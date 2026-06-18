@@ -1,0 +1,14 @@
+{
+  "gender": "Female",
+  "senior_citizen": 0,
+  "partner": "Yes",
+  "dependents": "No",
+  "tenure": 12,
+  "phone_service": "Yes",
+  "internet_service": "Fiber optic",
+  "contract": "Month-to-month",
+  "paperless_billing": "Yes",
+  "payment_method": "Electronic check",
+  "monthly_charges": 79.85,
+  "total_charges": 950.0
+}
